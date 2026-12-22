@@ -1,0 +1,7 @@
+candidate,val_IoU,best_epoch,epochs_run,minutes,trained_in
+CLAHE preprocessing,0.7357496550138436,15,15,29.7,this run
+EfficientNet-B0 + CBAM,0.7275388462025884,14,15,27.2,this run
+"ResNet-34, no CBAM",0.7216458641197644,14,15,35.2,this run
+ResNet-34 + CBAM (reference),0.7158647060793175,15,15,30.8,this run
+loss: BCE + Dice,0.7148638736250756,15,15,27.0,this run
+loss: BCE only,0.6890149160482225,11,15,25.1,this run
